@@ -1,0 +1,24 @@
+name: habit_tracker_port
+description: A Flutter port of the Figma Habit Tracker UI
+publish_to: 'none'
+version: 0.0.1
+
+environment:
+  sdk: '>=2.18.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  flutter_svg: ^1.1.6
+  shared_preferences: ^2.0.15
+  google_fonts: ^6.2.1
+  flutter_local_notifications: ^17.2.3
+  # FIX: thêm cho tính năng "bước chân theo GPS" (chạy nền cả khi tắt app)
+  geolocator: ^14.0.2
+  permission_handler: ^12.0.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
